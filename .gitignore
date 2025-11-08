@@ -1,0 +1,27 @@
+# Google Service Account (DO NOT COMMIT!)
+service_account.json
+
+# Environment variables (DO NOT COMMIT!)
+.env
+.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
